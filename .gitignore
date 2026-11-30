@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Results: keep the generated benchmark files OUT of git except the
+# template table in results/benchmark_results.md is generated locally
+# by the stub run; real results are regenerated on each machine.
+results/*.json
+!results/.gitkeep
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
