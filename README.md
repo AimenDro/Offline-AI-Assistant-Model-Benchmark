@@ -161,16 +161,23 @@ about the real models; they only prove the harness runs.
 | gemma2:2b | 22/30 | 73.3% | 734 ms | 20.0 |
 | qwen2.5:3b | 26/30 | 86.7% | 1134 ms | 13.0 |
 
-### Live results (to fill in)
+### Live results (real Ollama, Windows, 8 GB RAM)
 
-Run `python eval/run_benchmark.py` on Windows with Ollama and the
-three models pulled, then paste the real table here:
+Live run on 2026-12-02 in VS Code: all three models pulled with
+Ollama, then `python eval/run_benchmark.py` (real mode, 30 questions
+per model). The live CLI also answered correctly first:
+"What is the capital of Pakistan?" → Islamabad (llama3.2:1b,
+7672 ms, 14.7 tokens/s).
 
 | Model | Correct | Accuracy | Avg latency | Avg tokens/s |
 |---|---|---|---|---|
-| llama3.2:1b | /30 | | | |
-| gemma2:2b | /30 | | | |
-| qwen2.5:3b | /30 | | | |
+| llama3.2:1b | 29/30 | 96.7% | 5509 ms | 13.2 |
+| gemma2:2b | 29/30 | 96.7% | 8642 ms | 10.5 |
+| qwen2.5:3b | 30/30 | 100.0% | 8006 ms | 8.9 |
+
+On this 30-question set, qwen2.5:3b was the most accurate (30/30)
+and llama3.2:1b was the fastest (5509 ms average, 13.2 tokens/s) —
+the expected size/speed/accuracy trade-off for small local models.
 
 ## Decisions
 
