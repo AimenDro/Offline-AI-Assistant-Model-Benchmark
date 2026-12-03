@@ -93,7 +93,8 @@ package installs normally from `requirements.txt`.
 - **A model-based judge for scoring** — keyword scoring is the
   measured baseline first; a judge is only worth adding once this
   baseline exists to compare against.
-- **Real Ollama eval numbers** — the harness measures the stub.
-  Running the same 30 questions against real Ollama models on
-  Windows is the next step, and its numbers belong in the README's
-  "Live results" table.
+- **Real Ollama eval numbers** — done 2026-12-02. The same 30
+  questions ran against real Ollama models on Windows (8GB RAM):
+  qwen2.5:3b 30/30 most accurate, llama3.2:1b 29/30 fastest
+  (5509 ms avg), gemma2:2b 29/30 slowest. Numbers are in the
+  README's "Live results" table.
